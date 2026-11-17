@@ -278,24 +278,22 @@ outside trusted-bot spec exemptions. Candidate source never executes in the
 read-only completion observer; exact reviewed workflow identities and the same
 implementation/policy pin qualify before any scoped App minting.
 
-<!-- dependency-intake:core-development:start -->
+<!-- dependency-intake:framework-registry:start -->
 
-```json
-{
-  "schemaVersion": 1,
-  "kind": "development-dependency-intake",
-  "dependency": "@lapismd/design-core",
-  "version": "0.13.8",
-  "peer": null,
-  "integrity": "sha512-26mfx0JeYtwric3fl8awJkdek/tp7r+ZoCb/JnoWmbmBqHCPDKFXPuzWUklp+AYAbgOkWcIPNf8lWUJAbhaXWg==",
-  "importers": {
-    ".": {
-      "specifier": "0.13.8",
-      "version": "0.13.8(svelte@5.57.2)(tailwindcss@4.3.3)"
-    }
-  },
-  "policySha256": "2f45e4ece693460abed4d0333f79c2bb46c821038a6d54d1a38b20d17ceda765"
-}
-```
+Current registry dependency coordinates; qualification remains separate.
 
-<!-- dependency-intake:core-development:end -->
+<!-- prettier-ignore -->
+| Manifest | Dependency | Range | Locked version |
+| --- | --- | --- | --- |
+| `package.json` (devDependencies) | `@lapismd/design-core` | `0.13.8` | `0.13.8` |
+| `package.json` (devDependencies) | `@lapismd/spec-validator` | `^0.2.1` | `0.2.1` |
+
+Manifest, peer and integrity facts SHA256: `aee6c407b70ee4aa8fc904745319c90ba49eba859845330e55461b5636d77ee0`.
+
+<!-- dependency-intake:framework-registry:end -->
+
+Source-owned registry development preparation covers every consumed first-party
+package and active importer. Independent offline checks retain public peers,
+immutable metadata, compatible patch scope and canonical prose. Historical
+Core fixtures keep their original policy and negative assertions; native, audit,
+frozen installation, packaging and publication gates remain required.
