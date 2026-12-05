@@ -1,3 +1,4 @@
+import { checkWorkspaceIntake } from "./check-workspace-intake.mjs";
 import { sourceIntakeReader } from "./source-intake-reader.mjs";
 import { readFileSync, realpathSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -244,6 +245,11 @@ export function verifyCoreCanonicalIntake({
   return facts;
 }
 export function checkCoreCanonicalIntake(root = process.cwd()) {
+  if (
+    JSON.parse(readFileSync(resolve(root, policyPath), "utf8"))
+      .schemaVersion === 2
+  )
+    return checkWorkspaceIntake(root);
   const read = (path) => {
     const target = resolve(root, path);
     if (realpathSync(target) !== target) fail("non-regular source path");

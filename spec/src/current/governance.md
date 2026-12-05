@@ -137,32 +137,22 @@ remain distinct; no audit, branch, runtime or spec-first gate is weakened.
 ## Shared dependency intake
 
 LTERM-GOV-100/103 and LTERM-RELEASE-001/002 preserve the actual native version
-recipe and every existing package/publication gate. Only compatible Core0.13
-development patches are admitted automatically; latest Node-only validator0.2.1
-stays unchanged and unqualified SDK/runtime/peer migrations remain held. The
+recipe and every existing package/publication gate. All consumed published first-party development packages admit compatible
+forward patches through the source-owned workspace profile; unqualified
+SDK/runtime/peer migrations remain held. The
 independent normal check validates complete registry closure and managed facts
 outside trusted-bot spec exemptions. Candidate source never executes in the
 read-only completion observer; exact reviewed workflow identities and the same
 implementation/policy pin qualify before any scoped App minting.
 
-<!-- dependency-intake:core-development:start -->
+<!-- dependency-intake:framework-registry:start -->
 
-```json
-{
-  "schemaVersion": 1,
-  "kind": "development-dependency-intake",
-  "dependency": "@lapismd/design-core",
-  "version": "0.13.8",
-  "peer": null,
-  "integrity": "sha512-26mfx0JeYtwric3fl8awJkdek/tp7r+ZoCb/JnoWmbmBqHCPDKFXPuzWUklp+AYAbgOkWcIPNf8lWUJAbhaXWg==",
-  "importers": {
-    ".": {
-      "specifier": "0.13.8",
-      "version": "0.13.8(svelte@5.57.2)(tailwindcss@4.3.3)"
-    }
-  },
-  "policySha256": "2f45e4ece693460abed4d0333f79c2bb46c821038a6d54d1a38b20d17ceda765"
-}
-```
+Current registry dependency coordinates; qualification remains separate.
 
-<!-- dependency-intake:core-development:end -->
+Manifest, peer and integrity facts SHA256: `aee6c407b70ee4aa8fc904745319c90ba49eba859845330e55461b5636d77ee0`.
+
+<!-- dependency-intake:framework-registry:end -->
+
+Workspace intake baseline bytes and changed paths MUST share one immutable
+source range, preferring the actual pull-request base on GitHub. Ordinary
+local reads retain the single source parent and cannot snapshot dirty siblings.
