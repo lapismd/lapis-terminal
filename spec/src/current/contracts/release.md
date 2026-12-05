@@ -285,10 +285,10 @@ Current registry dependency coordinates; qualification remains separate.
 <!-- prettier-ignore -->
 | Manifest | Dependency | Range | Locked version |
 | --- | --- | --- | --- |
-| `package.json` (devDependencies) | `@lapismd/design-core` | `0.13.8` | `0.13.8` |
+| `package.json` (devDependencies) | `@lapismd/design-core` | `0.13.9` | `0.13.9` |
 | `package.json` (devDependencies) | `@lapismd/spec-validator` | `^0.2.1` | `0.2.1` |
 
-Manifest, peer and integrity facts SHA256: `aee6c407b70ee4aa8fc904745319c90ba49eba859845330e55461b5636d77ee0`.
+Manifest, peer and integrity facts SHA256: `b732b35af740b3c49df667d6d797a6fd1faa246faaf4a2e5be1db091530b2062`.
 
 <!-- dependency-intake:framework-registry:end -->
 
