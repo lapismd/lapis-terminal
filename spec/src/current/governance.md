@@ -152,3 +152,7 @@ Current registry dependency coordinates; qualification remains separate.
 Manifest, peer and integrity facts SHA256: `aee6c407b70ee4aa8fc904745319c90ba49eba859845330e55461b5636d77ee0`.
 
 <!-- dependency-intake:framework-registry:end -->
+
+Workspace intake baseline bytes and changed paths MUST share one immutable
+source range, preferring the actual pull-request base on GitHub. Ordinary
+local reads retain the single source parent and cannot snapshot dirty siblings.

@@ -1,10 +1,12 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
+import { changesFromVcs } from "@lapismd/spec-validator";
 export function sourceIntakeReader(
   root,
   execute = execFileSync,
   hasJj = existsSync(resolve(root, ".jj")),
+  env = execute === execFileSync ? process.env : {},
 ) {
   const run = (binary, args) =>
     execute(binary, args, {
@@ -12,7 +14,11 @@ export function sourceIntakeReader(
       encoding: "utf8",
       maxBuffer: 3 * 1024 * 1024,
     });
-  const parent = (
+  let parent;
+  if (env.GITHUB_EVENT_NAME === "pull_request" && env.GITHUB_EVENT_PATH)
+    parent = JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8"))
+      .pull_request?.base?.sha;
+  parent ??= (
     hasJj
       ? run("jj", [
           "--ignore-working-copy",
@@ -29,7 +35,7 @@ export function sourceIntakeReader(
     .split("\n")[0];
   if (!/^[a-f0-9]{40}$/.test(parent))
     throw Error("Source intake ancestry unavailable");
-  return (path) =>
+  const read = (path) =>
     hasJj
       ? run("jj", [
           "--ignore-working-copy",
@@ -41,4 +47,12 @@ export function sourceIntakeReader(
           path,
         ])
       : run("git", ["show", `${parent}:${path}`]);
+  read.sourceSha = parent;
+  read.changedFiles = () =>
+    changesFromVcs(
+      { base: parent, head: hasJj ? "@" : "HEAD" },
+      root,
+      (binary, args) => run(binary, args),
+    ).map((change) => change.path);
+  return read;
 }
