@@ -4,4 +4,4 @@ packages:
 onlyBuiltDependencies:
   - esbuild
 overrides:
-  "@lapismd/design-core": 0.13.8
+  "@lapismd/design-core": 0.13.9
