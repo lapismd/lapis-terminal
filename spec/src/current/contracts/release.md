@@ -280,15 +280,8 @@ implementation/policy pin qualify before any scoped App minting.
 
 <!-- dependency-intake:framework-registry:start -->
 
-Current registry dependency coordinates; qualification remains separate.
-
-<!-- prettier-ignore -->
-| Manifest | Dependency | Range | Locked version |
-| --- | --- | --- | --- |
-| `package.json` (devDependencies) | `@lapismd/design-core` | `0.13.9` | `0.13.9` |
-| `package.json` (devDependencies) | `@lapismd/spec-validator` | `^0.2.1` | `0.2.1` |
-
-Manifest, peer and integrity facts SHA256: `b732b35af740b3c49df667d6d797a6fd1faa246faaf4a2e5be1db091530b2062`.
+Dependency versions and integrity are verified from manifests and lockfiles.
+Routine version updates do not require changes to this specification contract.
 
 <!-- dependency-intake:framework-registry:end -->
 

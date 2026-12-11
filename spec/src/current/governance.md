@@ -5,7 +5,7 @@ LTERM-GOV-100/103 and every source, native and publication gate. Exact429
 recovery and deadline/permanent-error controls join the release-tooling suite;
 upload attempts are never retried. The Node-only validator0.2.1 corrects doctor
 discovery of this repository's configured verification chapter without changing
-the canonical mapping or introducing a specification exemption.
+the canonical mapping. The later dependency-only policy is governed below.
 
 The development-tooling security intake retains LTERM-GOV-100/103 and all
 platform/visual boundaries. Manifest/cohort and actual locked-cache regressions
@@ -26,12 +26,12 @@ Dependency update PRs from the trusted LapisMD App, Dependabot or Renovate MAY s
 
 ## Requirements
 
-| ID            | Requirement                                                                                                                                                                                              |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| LTERM-GOV-100 | Protected changes MUST update mapped canonical requirements or record an unchanged-contract justification, validation and milestone review in the same Jujutsu change.                                   |
-| LTERM-GOV-101 | Authored specification Markdown MUST stay within 400 lines and 32768 bytes. Every requirement MUST have exactly one verification row.                                                                    |
-| LTERM-GOV-102 | New production files MUST stay within 300 counted lines and tests within 500. Pinned imported exceptions MUST NOT grow. Evidence MUST distinguish fixtures, browser, native and platform acceptance.     |
-| LTERM-GOV-103 | Boundary, architecture, progress and spec-first checks MUST protect the package. Validation MUST begin at the narrow affected surface and widen for final integration. Committed history is append-only. |
+| ID            | Requirement                                                                                                                                                                                                                                                                                                             |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| LTERM-GOV-100 | Protected changes MUST update mapped canonical requirements or record an unchanged-contract justification, validation and milestone review in the same Jujutsu change. Existing dependency version updates and lockfiles MAY omit canonical edits for any author on PRs and main; all functional gates remain required. |
+| LTERM-GOV-101 | Authored specification Markdown MUST stay within 400 lines and 32768 bytes. Every requirement MUST have exactly one verification row.                                                                                                                                                                                   |
+| LTERM-GOV-102 | New production files MUST stay within 300 counted lines and tests within 500. Pinned imported exceptions MUST NOT grow. Evidence MUST distinguish fixtures, browser, native and platform acceptance.                                                                                                                    |
+| LTERM-GOV-103 | Boundary, architecture, progress and spec-first checks MUST protect the package. Validation MUST begin at the narrow affected surface and widen for final integration. Committed history is append-only.                                                                                                                |
 
 Catalog dependencies use released registry packages. Application shell examples
 must not introduce a sibling-checkout dependency or a Design Core dependency
@@ -147,9 +147,8 @@ implementation/policy pin qualify before any scoped App minting.
 
 <!-- dependency-intake:framework-registry:start -->
 
-Current registry dependency coordinates; qualification remains separate.
-
-Manifest, peer and integrity facts SHA256: `b732b35af740b3c49df667d6d797a6fd1faa246faaf4a2e5be1db091530b2062`.
+Dependency versions and integrity are verified from manifests and lockfiles.
+Routine version updates do not require changes to this specification contract.
 
 <!-- dependency-intake:framework-registry:end -->
 
