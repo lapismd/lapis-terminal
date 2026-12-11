@@ -43,3 +43,5 @@
 - [Qualified version runtime guard](history/2026-11-16-version-runtime-guard.md)
 - [Bounded Core automation](history/2026-11-17-bounded-core-automation.md)
 - [First-party registry admission](history/2026-12-05-first-party-admission.md)
+
+- [Dependency contract maintenance](history/2026-12-11-dependency-contract-policy.md)
